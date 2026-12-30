@@ -9,18 +9,16 @@ ORCID: 0009-0009-1778-6728
 
 ## Abstract
 
-The fixed-variable exponential limit is not, in general, transferable to a sequence of arguments approaching the moving boundary of its domain. In §13, p. 337 of the 1876 collected edition of F. W. Bessel's 1812 study of the logarithmic integral, an extension to increasing real arguments subject only to the restriction $x<2m$ is stated. We exhibit an explicit arithmetic sequence satisfying this restriction for which the binomial expression does not converge to zero. We establish the exact criterion for absolute vanishing on the stated domain and distinguish this defect from the validity of the ordinary fixed-variable limit and the narrower integration range used in the argument.
+The fixed-variable exponential limit is not, in general, transferable to a sequence of arguments approaching the moving boundary of its domain. In §13, p. 337 of the 1876 collected edition of F. W. Bessel's 1812 study of the logarithmic integral, an extension to increasing real arguments subject only to the restriction $x < 2m$ is stated. We exhibit an explicit arithmetic sequence satisfying this restriction for which the binomial expression does not converge to zero. We establish the exact criterion for absolute vanishing on the stated domain and distinguish this defect from the validity of the ordinary fixed-variable limit and the narrower integration range used in the argument.
 
 **Keywords:** exponential limit; moving domain; arithmetic counterexample; Bessel; logarithmic integral.
 
 ## 1. Statement under scrutiny
 
-The last paragraph of §13 on the printed page 337 extends the fixed-variable replacement of $(1-x/m)^m$ by $e^{-x}$ to increasing $x$, on the basis that $x<2m$ implies the base has magnitude less than one. The primary source is the 1876 collected edition [1]. We examine the literal absolute-limit implication:
+The last paragraph of §13 on the printed page 337 extends the fixed-variable replacement of $(1-x/m)^m$ by $e^{-x}$ to increasing $x$, on the basis that $x < 2m$ implies the base has magnitude less than one. The primary source is the 1876 collected edition [1]. We examine the literal absolute-limit implication:
 
 $$
-0<x_m<2m,\qquad x_m\to\infty
-\quad\Longrightarrow\quad
-\lim_{m\to\infty}(1-x_m/m)^m=0.
+0 < x_m < 2m,\qquad x_m\to\infty\quad\Longrightarrow\quad\lim_{m\to\infty}\left(1-\frac{x_m}{m}\right)^m=0.
 $$
 
 ## 2. Constructive counterexample
@@ -34,8 +32,7 @@ $$
 Both hypotheses hold exactly. However,
 
 $$
-\left(1-\frac{x_m}{m}\right)^m
-=(-1)^m\left(1-\frac1m\right)^m.
+\left(1-\frac{x_m}{m}\right)^m =(-1)^m\left(1-\frac{1}{m}\right)^m.
 $$
 
 Its magnitude converges to $e^{-1}$, while $e^{-(2m-1)}$ converges to zero. Consequently, the difference does not converge to zero in absolute value.
@@ -43,27 +40,23 @@ Its magnitude converges to $e^{-1}$, while $e^{-(2m-1)}$ converges to zero. Cons
 The obstruction is also verifiable without numerical approximation of the exponential. From the binomial expansion,
 
 $$
-\left(1+\frac{1}{m-1}\right)^{m-1}
-=\sum_{k=0}^{m-1}\frac{\binom{m-1}{k}}{(m-1)^k}
-\le\sum_{k=0}^{m-1}\frac1{k!}<3.
+\left(1+\frac{1}{m-1}\right)^{m-1} =\sum_{k=0}^{m-1}\frac{\binom{m-1}{k}}{(m-1)^k} \le\sum_{k=0}^{m-1}\frac{1}{k!} < 3.
 $$
 
 As $m/(m-1)\le2$, this implies
 
 $$
-\left(\frac{m-1}{m}\right)^m>\frac16.
+\left(\frac{m-1}{m}\right)^m > \frac{1}{6}.
 $$
 
 This strict, uniform bound supplies a witness to nonvanishing for every $m\ge2$, not merely a finite numerical observation.
 
 ## 3. Correct domain condition
 
-Define $d_m=\min(x_m,2m-x_m)$ on $0<x_m<2m$. Then
+Define $d_m=\min(x_m,2m-x_m)$ on $0 < x_m < 2m$. Then
 
 $$
-\left|1-\frac{x_m}{m}\right|^m
-=\left(1-\frac{d_m}{m}\right)^m
-\le e^{-d_m}.
+\left|1-\frac{x_m}{m}\right|^m =\left(1-\frac{d_m}{m}\right)^m \le e^{-d_m}.
 $$
 
 Therefore $d_m\to\infty$ suffices for absolute vanishing. Conversely, if $d_m$ stays bounded along a subsequence by $D$, the magnitude is bounded below along that subsequence by $(1-D/m)^m$, which tends to $e^{-D}>0$. Thus $d_m\to\infty$ is necessary as well as sufficient. The condition $x_m\to\infty$ alone is insufficient; the distance to the upper boundary must also diverge.

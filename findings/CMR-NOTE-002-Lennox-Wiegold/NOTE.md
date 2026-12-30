@@ -9,37 +9,34 @@ ORCID: 0009-0009-1778-6728
 
 ## Abstract
 
-An auxiliary statement in the converse proof of Theorem 2.1 of Lennox and Wiegold (1993) asserts noncommutativity of the automorphism group of $\mathbb Z\times C_n$ for $n\ne1$. We establish an explicit exception at $n=2$. The automorphisms admit a finite constructive parametrization, and their composition law proves that the group is isomorphic to $C_2\times C_2$. This identifies a precise defect in the stated intermediate assertion and delineates its implications for the surrounding argument.
+An auxiliary statement in the converse proof of Theorem 2.1 of Lennox and Wiegold (1993) asserts noncommutativity of the automorphism group of $\mathbb{Z}\times C_n$ for $n\ne1$. We establish an explicit exception at $n=2$. The automorphisms admit a finite constructive parametrization, and their composition law proves that the group is isomorphic to $C_2\times C_2$. This identifies a precise defect in the stated intermediate assertion and delineates its implications for the surrounding argument.
 
 **Keywords:** automorphism groups; finite arithmetic verification; counterexample; abelian groups; MD-groups.
 
 ## 1. Target assertion
 
-On printed p. 86 of *On a Question of Deaconescu About Automorphisms*, the authors use the auxiliary assertion that $\mathbb Z\times C_n$ has a nonabelian automorphism group when $n\ne1$ [1]. The case $n=2$ meets the specified numerical restriction.
+On printed p. 86 of *On a Question of Deaconescu About Automorphisms*, the authors use the auxiliary assertion that $\mathbb{Z}\times C_n$ has a nonabelian automorphism group when $n\ne1$ [1]. The case $n=2$ meets the specified numerical restriction.
 
 ## 2. Exact counterexample
 
-Let $A=\mathbb Z\times C_2$ in additive coordinates $(m,t)$, with $m\in\mathbb Z$ and $t$ interpreted modulo two. The torsion subgroup is characteristic and its only nonidentity element must be fixed by every automorphism. The induced map on the quotient $A/C_2\cong\mathbb Z$ is multiplication by an integer unit $\varepsilon\in\{-1,1\}$.
+Let $A=\mathbb{Z}\times C_2$ in additive coordinates $(m,t)$, with $m\in\mathbb{Z}$ and $t$ interpreted modulo two. The torsion subgroup is characteristic and its only nonidentity element must be fixed by every automorphism. The induced map on the quotient $A/C_2\cong\mathbb{Z}$ is multiplication by an integer unit $\varepsilon=\pm 1$.
 
 It follows that every automorphism has the form
 
 $$
-f_{\varepsilon,v}(m,t)=(\varepsilon m,\ t+vm\pmod2),
-\qquad \varepsilon\in\{-1,1\},\quad v\in\{0,1\}.
+f_{\varepsilon,v}(m,t)=(\varepsilon m,\ t+vm\pmod{2}), \qquad \varepsilon=\pm 1,\quad v=0,1.
 $$
 
 Conversely, each of these four explicit maps is an automorphism. Their composition satisfies
 
 $$
-f_{\varepsilon,v}\circ f_{\eta,w}
-=f_{\varepsilon\eta,\, w+v\eta\bmod2}
-=f_{\varepsilon\eta,\,v+w\bmod2}.
+f_{\varepsilon,v}\circ f_{\eta,w} =f_{\varepsilon\eta,\, (w+v\eta)\bmod 2} =f_{\varepsilon\eta,\,(v+w)\bmod 2}.
 $$
 
-Since $\eta\equiv1\pmod2$, this law is symmetric in the two parameter pairs. Every element has order dividing two and the four maps are distinct. Hence
+Since $\eta\equiv1\pmod{2}$, this law is symmetric in the two parameter pairs. Every element has order dividing two and the four maps are distinct. Hence
 
 $$
-\operatorname{Aut}(\mathbb Z\times C_2)\cong C_2\times C_2,
+\mathrm{Aut}(\mathbb{Z}\times C_2)\cong C_2\times C_2,
 $$
 
 which is abelian. This contradicts the auxiliary assertion at $n=2$.
