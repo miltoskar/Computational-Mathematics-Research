@@ -6,7 +6,7 @@ ORCID: 0009-0009-1778-6728
 
 ## Scope
 
-This repository records independently verified mathematical findings, including explicit arithmetic counterexamples, claim-level refutations, and scoped computational corrections. Each note identifies the exact statement, assumptions, reproducible witness, source, limitations and verification artifacts.
+This repository records independently verified mathematical findings, including explicit arithmetic counterexamples, claim-level refutations, and scoped computational corrections. Each note identifies the exact statement, assumptions, reproducible witness, source, limitations and verification artifacts. Computational work uses Python, C++, GNU Octave, and PARI/GP, as applicable to each investigation.
 
 Individual notes are intended to receive their own persistent DOI through Zenodo. DOI links will be added only after the corresponding record is registered. The notes are technical research outputs.
 
