@@ -2,7 +2,8 @@
 
 Author: Miltiadis Karazoupis  
 Independent Researcher; miltos.karazoupis@gmail.com  
-ORCID: 0009-0009-1778-6728
+ORCID: 0009-0009-1778-6728  
+LinkedIn: [Miltiadis Karazoupis](https://gr.linkedin.com/in/miltiadis-karazoupis-ba264754)
 
 ## Scope
 
