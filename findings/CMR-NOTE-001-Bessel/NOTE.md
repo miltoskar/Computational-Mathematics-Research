@@ -9,63 +9,51 @@ ORCID: 0009-0009-1778-6728
 
 ## Abstract
 
-The fixed-variable exponential limit is not, in general, transferable to a sequence of arguments approaching the moving boundary of its domain. In §13, p. 337 of the 1876 collected edition of F. W. Bessel's 1812 study of the logarithmic integral, an extension to increasing real arguments subject only to the restriction $x < 2m$ is stated. We exhibit an explicit arithmetic sequence satisfying this restriction for which the binomial expression does not converge to zero. We establish the exact criterion for absolute vanishing on the stated domain and distinguish this defect from the validity of the ordinary fixed-variable limit and the narrower integration range used in the argument.
+The fixed-variable exponential limit is not, in general, transferable to a sequence of arguments approaching the moving boundary of its domain. In §13, p. 337 of the 1876 collected edition of F. W. Bessel's 1812 study of the logarithmic integral, an extension to increasing real arguments subject only to the restriction x < 2m is stated. We exhibit an explicit arithmetic sequence satisfying this restriction for which the binomial expression does not converge to zero. We establish the exact criterion for absolute vanishing on the stated domain and distinguish this defect from the validity of the ordinary fixed-variable limit and the narrower integration range used in the argument.
 
 **Keywords:** exponential limit; moving domain; arithmetic counterexample; Bessel; logarithmic integral.
 
 ## 1. Statement under scrutiny
 
-The last paragraph of §13 on the printed page 337 extends the fixed-variable replacement of $(1-x/m)^m$ by $e^{-x}$ to increasing $x$, on the basis that $x < 2m$ implies the base has magnitude less than one. The primary source is the 1876 collected edition [1]. We examine the literal absolute-limit implication:
+The last paragraph of §13 on the printed page 337 extends the fixed-variable replacement of (1 − x/m)ᵐ by e⁻ˣ to increasing x, on the basis that x < 2m implies the base has magnitude less than one. The primary source is the 1876 collected edition [1]. We examine the literal absolute-limit implication:
 
-$$
-0 < x_m < 2m,\qquad x_m\to\infty\quad\Longrightarrow\quad\lim_{m\to\infty}\left(1-\frac{x_m}{m}\right)^m=0.
-$$
+![0 < xₘ < 2m, xₘ → ∞ implies lim as m → ∞ of (1 − xₘ/m)ᵐ = 0.](equations/equation-01.png)
 
 ## 2. Constructive counterexample
 
-For each integer $m\ge2$, define
+For each integer m ≥ 2, define
 
-$$
-x_m=2m-1.
-$$
+![xₘ = 2m − 1.](equations/equation-02.png)
 
 Both hypotheses hold exactly. However,
 
-$$
-\left(1-\frac{x_m}{m}\right)^m =(-1)^m\left(1-\frac{1}{m}\right)^m.
-$$
+![(1 − xₘ/m)ᵐ = (−1)ᵐ(1 − 1/m)ᵐ.](equations/equation-03.png)
 
-Its magnitude converges to $e^{-1}$, while $e^{-(2m-1)}$ converges to zero. Consequently, the difference does not converge to zero in absolute value.
+Its magnitude converges to e⁻¹, while e⁻⁽²ᵐ⁻¹⁾ converges to zero. Consequently, the difference does not converge to zero in absolute value.
 
 The obstruction is also verifiable without numerical approximation of the exponential. From the binomial expansion,
 
-$$
-\left(1+\frac{1}{m-1}\right)^{m-1} =\sum_{k=0}^{m-1}\frac{\binom{m-1}{k}}{(m-1)^k} \le\sum_{k=0}^{m-1}\frac{1}{k!} < 3.
-$$
+![(1 + 1/(m − 1))^(m−1) = Σ from k = 0 to m − 1 of binomial(m−1,k)/(m−1)ᵏ ≤ Σ from k = 0 to m − 1 of 1/k! < 3.](equations/equation-04.png)
 
-As $m/(m-1)\le2$, this implies
+As m/(m − 1) ≤ 2, this implies
 
-$$
-\left(\frac{m-1}{m}\right)^m > \frac{1}{6}.
-$$
+![((m−1)/m)ᵐ > 1/6.](equations/equation-05.png)
 
-This strict, uniform bound supplies a witness to nonvanishing for every $m\ge2$, not merely a finite numerical observation.
+This strict, uniform bound supplies a witness to nonvanishing for every m ≥ 2, not merely a finite numerical observation.
 
 ## 3. Correct domain condition
 
-Define $d_m=\min(x_m,2m-x_m)$ on $0 < x_m < 2m$. Then
+Define dₘ = min(xₘ, 2m − xₘ) on 0 < xₘ < 2m. Then
 
-$$
-\left|1-\frac{x_m}{m}\right|^m =\left(1-\frac{d_m}{m}\right)^m \le e^{-d_m}.
-$$
+![|1 − xₘ/m|ᵐ = (1 − dₘ/m)ᵐ ≤ e raised to the power −dₘ.](equations/equation-06.png)
 
-Therefore $d_m\to\infty$ suffices for absolute vanishing. Conversely, if $d_m$ stays bounded along a subsequence by $D$, the magnitude is bounded below along that subsequence by $(1-D/m)^m$, which tends to $e^{-D}>0$. Thus $d_m\to\infty$ is necessary as well as sufficient. The condition $x_m\to\infty$ alone is insufficient; the distance to the upper boundary must also diverge.
+Therefore dₘ → ∞ suffices for absolute vanishing. Conversely, if dₘ stays bounded along a subsequence by D, the magnitude is bounded below along that subsequence by (1 − D/m)ᵐ, which tends to e⁻ᴰ > 0. Thus dₘ → ∞ is necessary as well as sufficient. The condition xₘ → ∞ alone is insufficient; the distance to the upper boundary must also diverge.
 
 ## 4. Scope and reproducibility
 
-An exact rational Python check and an independent GNU MP integer-power check verify the bound and sign for $2\le m\le256$. The accompanying scripts and matched outputs record 255 witness rows; the analytic bound above establishes the result without extrapolation from that range.
+An exact rational Python check and an independent GNU MP integer-power check verify the bound and sign for 2 ≤ m ≤ 256. The accompanying scripts and matched outputs record 255 witness rows; the analytic bound above establishes the result without extrapolation from that range.
 
-The counterexample refutes the literal unrestricted moving-domain assertion in the inspected printed edition. It neither refutes the ordinary fixed-variable exponential limit nor establishes a failure on the narrower range $0\le x\le m$ actually used for integration. It does not imply that the final logarithmic-integral identity is false. Attribution of the defect to the original 1812 printing rather than its later edition, and historical priority for the elementary correction, are not asserted.
+The counterexample refutes the literal unrestricted moving-domain assertion in the inspected printed edition. It neither refutes the ordinary fixed-variable exponential limit nor establishes a failure on the narrower range 0 ≤ x ≤ m actually used for integration. It does not imply that the final logarithmic-integral identity is false. Attribution of the defect to the original 1812 printing rather than its later edition, and historical priority for the elementary correction, are not asserted.
 
 ## Reference
 
