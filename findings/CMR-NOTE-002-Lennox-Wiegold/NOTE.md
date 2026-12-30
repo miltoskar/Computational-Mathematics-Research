@@ -30,7 +30,7 @@ $$
 Conversely, each of these four explicit maps is an automorphism. Their composition satisfies
 
 $$
-f_{\varepsilon,v}\circ f_{\eta,w} =f_{\varepsilon\eta,\, (w+v\eta)\bmod 2} =f_{\varepsilon\eta,\,(v+w)\bmod 2}.
+f_{\varepsilon,v}\circ f_{\eta,w} =f_{\varepsilon\eta,  (w+v\eta)\bmod 2} =f_{\varepsilon\eta, (v+w)\bmod 2}.
 $$
 
 Since $\eta\equiv1\pmod{2}$, this law is symmetric in the two parameter pairs. Every element has order dividing two and the four maps are distinct. Hence

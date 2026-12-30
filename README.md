@@ -12,7 +12,7 @@ Individual notes are intended to receive their own persistent DOI through Zenodo
 
 ## Verified findings
 
-- [CMR-NOTE-001 — Bessel moving-domain counterexample](findings/CMR-NOTE-001-Bessel/NOTE.md)
-- [CMR-NOTE-002 — Lennox–Wiegold order-two automorphism counterexample](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.md)
+- [CMR-NOTE-001 — Bessel moving-domain counterexample](findings/CMR-NOTE-001-Bessel/NOTE.md) · [PDF](findings/CMR-NOTE-001-Bessel/NOTE.pdf)
+- [CMR-NOTE-002 — Lennox–Wiegold order-two automorphism counterexample](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.md) · [PDF](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.pdf)
 
 DOI registration is pending for both individual findings.
