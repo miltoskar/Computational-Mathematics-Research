@@ -5,7 +5,7 @@ Independent Researcher; miltos.karazoupis@gmail.com
 ORCID: 0009-0009-1778-6728
 
 **Document type:** Computational mathematical correction note.  
-**Status:** Verified source-edition-specific result; not peer reviewed.
+**Status:** Verified source-edition-specific result.
 
 ## Abstract
 
