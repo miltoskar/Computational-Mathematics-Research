@@ -15,4 +15,4 @@ This repository records independently verified mathematical findings, including 
 - [CMR-NOTE-002 — Lennox–Wiegold order-two automorphism counterexample](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.md) · [PDF](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25792888)
 
 - [CMR-NOTE-003 — A Final-Term Sign Error in Bessel’s Harmonic-Number Identity (1876 Edition)](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.md) · [PDF](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25861793)
-- [CMR-NOTE-004 — A Sign Error in Bessel’s Integral for Euler’s Constant (1876 Edition)](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.md) · [PDF](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.pdf)
+- [CMR-NOTE-004 — A Sign Error in Bessel’s Integral for Euler’s Constant (1876 Edition)](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.md) · [PDF](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25864908)
