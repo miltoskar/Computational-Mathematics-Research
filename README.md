@@ -19,4 +19,4 @@ This repository records independently verified mathematical findings, including 
 
 ## Standalone research articles
 
-- [A Certified 34-Digit Prime in a Cyclic Degree-Four Elliptic-Curve Isogeny](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/README.md) · [PDF](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/ARTICLE.pdf)
+- [A Certified 34-Digit Prime in a Cyclic Degree-Four Elliptic-Curve Isogeny](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/README.md) · [PDF](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/ARTICLE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25867180)
