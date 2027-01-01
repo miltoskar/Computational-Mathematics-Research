@@ -16,3 +16,7 @@ This repository records independently verified mathematical findings, including 
 
 - [CMR-NOTE-003 — A Final-Term Sign Error in Bessel’s Harmonic-Number Identity (1876 Edition)](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.md) · [PDF](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25861793)
 - [CMR-NOTE-004 — A Sign Error in Bessel’s Integral for Euler’s Constant (1876 Edition)](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.md) · [PDF](findings/CMR-NOTE-004-Bessel-Binomial-Integral/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25864908)
+
+## Standalone research articles
+
+- [A Certified 34-Digit Prime in a Cyclic Degree-Four Elliptic-Curve Isogeny](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/README.md) · [PDF](findings/CMR-PRIME-001-Cyclic-Four-Isogeny/ARTICLE.pdf)
