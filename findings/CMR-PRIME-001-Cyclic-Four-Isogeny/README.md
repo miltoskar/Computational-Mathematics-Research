@@ -4,6 +4,8 @@ Author: Miltiadis Karazoupis
 Independent Researcher · miltos.karazoupis@gmail.com
 ORCID: [0009-0009-1778-6728](https://orcid.org/0009-0009-1778-6728)
 
+**DOI:** [10.5281/zenodo.25867180](https://doi.org/10.5281/zenodo.25867180)
+
 ## Abstract
 
 An exact arithmetic investigation of cyclic degree-four isogenies between the reductions of the elliptic curves y² = x³ + x + 1 and y² = x³ + 2x + 1 identifies two exceptional primes above 3 of good reduction: 587 and the 34-digit prime 1530217562174097952124007998525899. At the large prime the isogeny descends to its prime field; at 587 the minimum cyclic-isogeny extension degree is two. A polynomial resultant and an independent classical modular-polynomial evaluation establish the exact classification. Recursive deterministic Lucas certificates prove primality. Independent Python and C++/GMP computations agree across 5,157 rows.
