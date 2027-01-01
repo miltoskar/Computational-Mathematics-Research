@@ -11,7 +11,7 @@ This repository records independently verified mathematical findings, including 
 
 ## Verified findings
 
-- [CMR-NOTE-001 — Bessel moving-domain counterexample](findings/CMR-NOTE-001-Bessel/NOTE.md) · [PDF](findings/CMR-NOTE-001-Bessel/NOTE.pdf)
-- [CMR-NOTE-002 — Lennox–Wiegold order-two automorphism counterexample](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.md) · [PDF](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.pdf)
+- [CMR-NOTE-001 — Bessel moving-domain counterexample](findings/CMR-NOTE-001-Bessel/NOTE.md) · [PDF](findings/CMR-NOTE-001-Bessel/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25792804)
+- [CMR-NOTE-002 — Lennox–Wiegold order-two automorphism counterexample](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.md) · [PDF](findings/CMR-NOTE-002-Lennox-Wiegold/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25792888)
 
 - [CMR-NOTE-003 — A Final-Term Sign Error in Bessel’s Harmonic-Number Identity (1876 Edition)](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.md) · [PDF](findings/CMR-NOTE-003-Bessel-Harmonic-Sign/NOTE.pdf) · [DOI](https://doi.org/10.5281/zenodo.25861793)
