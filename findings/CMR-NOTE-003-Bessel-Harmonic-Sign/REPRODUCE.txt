@@ -1,0 +1,10 @@
+Source: F. W. Bessel, 1876 collected edition, vol. 2, article 108, §13 p.337 footnote.
+https://www.e-rara.ch/download/pdf/4583364.pdf#page=9
+Original PDF SHA256 2909433c4f81a9629c0b6c1c6a1ff280eb09c3b262242b9bbe4e9feab5939233 (3,241,668 bytes), page 9 visually verified. The final printed exponent is r.
+Reproduction: python3 verify.py > python.csv
+g++ -std=c++17 -O2 verify.cpp -lgmpxx -lgmp -o verify
+./verify > cpp.csv
+cmp python.csv cpp.csv
+cmp python.csv verification.csv
+Each CSV row is r, exact harmonic number, exact literal printed expression, printed-minus-correct. 252 rows r=5..256. Both implementations additionally verify the corrected harmonic identity for r=1..256. No floating point used.
+NOTE.pdf is the typeset mathematical note. NOTE.md uses equation images cropped from that same PDF; NOTE_SOURCE.tex is the supporting editable typesetting source. All displayed math compared to the note.
