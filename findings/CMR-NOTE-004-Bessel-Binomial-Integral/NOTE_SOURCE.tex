@@ -1,0 +1,152 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{A Sign Error in Bessel's Integral for Euler's Constant (1876
+Edition)}\label{a-sign-error-in-bessels-integral-for-eulers-constant-1876-edition}
+
+Author: Miltiadis Karazoupis\\
+Independent Researcher; miltos.karazoupis@gmail.com\\
+ORCID: 0009-0009-1778-6728
+
+\subsection{Abstract}\label{abstract}
+
+The continuation of the Euler-constant calculation on p.~338 of the 1876
+collected edition of F. W. Bessel's 1812 study of the logarithmic
+integral prints a positive sign before an integral whose value is the
+negative harmonic number. The literal expression therefore diverges to
+negative infinity, whereas the next displayed line gives the convergent
+difference between a harmonic number and a logarithm. We establish the
+exact integral evaluation, exhibit a finite rational witness to the sign
+inconsistency, and identify the one-sign correction required by the
+adjacent calculation.
+
+\textbf{Keywords:} Euler--Mascheroni constant; harmonic numbers;
+binomial integral; arithmetic correction; Bessel.
+
+\subsection{1. Statement under scrutiny}\label{statement-under-scrutiny}
+
+The continuation at the bottom of p.~338, §13, of the inspected
+collected edition {[}1{]} begins with the expression
+
+\[C=-\log m+\int_0^m\frac{(1-x/m)^m-1}{x}\,dx.\]
+
+Here \(m\) is a positive integer in the binomial expression. The
+subsequent displayed lines express the same quantity as
+
+\[H_m-\log m,\qquad H_m=\sum_{k=1}^m\frac1k.\]
+
+We scrutinize the equality of these two expressions, not the existence
+or value of Euler's constant itself.
+
+\subsection{2. Exact evaluation}\label{exact-evaluation}
+
+Write
+
+\[I_m=\int_0^m\frac{(1-x/m)^m-1}{x}\,dx.\]
+
+The singularity at zero is removable. Substitution \(t=x/m\) followed by
+the finite geometric identity gives
+
+\[I_m=-\int_0^1\frac{1-(1-t)^m}{t}\,dt
+=-\int_0^1\sum_{k=0}^{m-1}(1-t)^k\,dt=-H_m.\]
+
+Thus the printed plus sign gives \(-\log m-H_m\), rather than the
+subsequent expression \(H_m-\log m\).
+
+At \(m=1\), the printed integral reduces to the integral of the constant
+\(-1\) over {[}0,1{]}. Since log 1 = 0, the first expression gives
+\(-1\) and the subsequent expression gives \(+1\). The discrepancy for
+all positive integers is
+
+\[(-\log m+I_m)-(H_m-\log m)=-2H_m\ne0.\]
+
+\subsection{3. Corrected limit and
+verification}\label{corrected-limit-and-verification}
+
+The required sign before the integral is negative. With this correction,
+
+\[\lim_{m\to\infty}[-\log m-I_m]
+=\lim_{m\to\infty}(H_m-\log m)=\gamma.\]
+
+The literal positive-sign expression tends to negative infinity because
+\(\log m\to\infty\) and \(H_m>0\). No moving-domain approximation is
+required to establish the exact integral identity.
+
+Python integrates the binomial polynomial term by term using rational
+arithmetic; C++/GNU MP independently evaluates the finite geometric
+decomposition. The 256 matching exact rows for \(1\leq m\leq256\)
+include the finite witness, the integral, and the difference between the
+two lines. The general evaluation does not depend on extrapolation from
+those rows.
+
+The discrepancy is localized to the printed sign in the 1876 edition.
+The corrected Euler-constant limit is classical; no historical priority
+or attribution to the original 1812 printing is asserted.
+
+\subsection{Reference}\label{reference}
+
+{[}1{]} F. W. Bessel, ``Untersuchung der durch das Integral \ldots{}
+ausgedrückten transcendenten Function,'' Königsberger Archiv für
+Naturwissenschaft und Mathematik, vol.~1 (1812), reprinted in
+\emph{Abhandlungen von Friedrich Wilhelm Bessel}, vol.~2, Leipzig, 1876,
+article 108, §13, pp.~337--338, continuation at the foot of p.~338.
+ETH-Bibliothek Zürich, Rar 1461.
+\href{https://www.e-rara.ch/download/pdf/4583364.pdf\#page=10}{Digitized
+primary source, printed p.~338};
+\href{https://doi.org/10.3931/e-rara-14628}{collected volume}.
+
+\end{document}
